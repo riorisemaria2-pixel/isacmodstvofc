@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>🛒 Isac Mods TV - Loja Oficial</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:Arial,Helvetica,sans-serif;
+background:#020617;
+color:white;
+text-align:center;
+}
+
+header{
+background:#020617;
+padding:15px;
+border-bottom:2px solid #22c55e;
+}
+
+h1{color:#22c55e;margin:5px}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:15px;
+}
+
+.card{
+background:#020617;
+border:1px solid #22c55e;
+border-radius:12px;
+padding:15px;
+width:300px;
+margin:10px;
+box-shadow:0 0 10px #22c55e44;
+}
+
+.card h3{color:#22c55e;margin:5px}
+
+.btn{
+display:block;
+margin-top:8px;
+padding:12px;
+background:#22c55e;
+color:black;
+font-weight:bold;
+border-radius:10px;
+text-decoration:none;
+}
+
+.btn:hover{background:#16a34a}
+
+.btn2{
+display:block;
+margin-top:8px;
+padding:10px;
+background:#0ea5e9;
+color:black;
+font-weight:bold;
+border-radius:10px;
+text-decoration:none;
+}
+
+small{color:#94a3b8}
+
+footer{
+margin:15px;
+font-size:13px;
+color:#94a3b8;
+}
+
+#radio{margin-top:15px;}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.8);
+z-index:9999;
+}
+
+.modal-content{
+background:#020617;
+border:1px solid #22c55e;
+border-radius:12px;
+padding:15px;
+width:90%;
+max-width:400px;
+margin:15% auto;
+}
+
+.close{
+background:red;
+padding:6px 10px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.stars span{
+font-size:22px;
+cursor:pointer;
+color:#444;
+}
+.stars .on{color:gold;}
+
+.float-btn{
+position:fixed;
+right:20px;
+width:55px;
+height:55px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:26px;
+color:white;
+text-decoration:none;
+box-shadow:0 0 10px #000;
+z-index:99999;
+transition:0.2s;
+}
+
+.float-btn:hover{transform:scale(1.1)}
+#zap{bottom:20px;background:#25D366;}
+#tg{bottom:90px;background:#229ED9;}
+#yt{bottom:160px;background:#FF0000;}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🛒 Isac Mods TV - Lojinha Oficial</h1>
+<p>Scripts • Mods • Hacks • Downloads Diretos</p>
+
+<div id="radio">
+<audio controls autoplay loop>
+<source src="https://jpdofunk3.com.br/stream/baile-da-selva" type="audio/mpeg">
+</audio>
+<p>📻 Rádio Online</p>
+</div>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h3>🔥 Hacker Free Fire</h3>
+<p>Menu mod atualizado</p>
+
+<div class="stars" onclick="avaliar(this)">
+<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+</div>
+
+<a class="btn" href="https://www.mediafire.com/file/SEU_LINK" target="_blank" onclick="contar(1)">⬇️ Baixar</a>
+<a class="btn2" onclick="detalhes(`Aimlock<br>Wallhack<br>Antiban<br>Auto Headshot`)">👁️ Ver detalhes</a>
+<small>📥 Downloads: <span id="d1">0</span></small>
+</div>
+
+<div class="card">
+<h3>🏙️ Script Rio Rise</h3>
+<p>Script atualizado</p>
+
+<div class="stars" onclick="avaliar(this)">
+<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+</div>
+
+<a class="btn" href="https://www.mediafire.com/file/SEU_LINK" target="_blank" onclick="contar(2)">⬇️ Baixar</a>
+<a class="btn2" onclick="detalhes(`👤 💪 <b>MENU PLAYER</b><br>
+🎮 <b>MENU JOGADOR</b><br>
+🚶 <b>ANDAR AFK (SOZINHO)</b><br>
+🤖 <b>INICIAR FARM MINA BOT (AUTO REAL)</b><br>
+🗺️ <b>TELEPORTA MAPA NOVO</b><br>
+💰 <b>MENU FARM</b><br>
+🔫 <b>MENU ARMAS</b><br>
+🚔 <b>MENU PRISÃO</b><br>
+📍 <b>TELEPORTES</b><br>
+🛰️ <b>TELEPORTE GPS</b><br>
+🚌 <b>FARME ÔNIBUS</b><br>
+🌍 <b>EMPREGOS PÚBLICOS</b><br>
+👀 <b>PUXAR DINHEIRO VISUAL</b><br>
+🪖 <b>ROUBAR COFRE EXÉRCITO</b><br>
+📍 <b>COORDENADAS MAPA</b>`)">👁️ Ver detalhes</a>
+<small>📥 Downloads: <span id="d2">0</span></small>
+</div>
+
+<div class="card">
+<h3>🚇 Script Subway Surf</h3>
+<p>Mod completo</p>
+
+<div class="stars" onclick="avaliar(this)">
+<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+</div>
+
+<a class="btn" href="https://www.mediafire.com/file/SEU_LINK" target="_blank" onclick="contar(3)">⬇️ Baixar</a>
+<a class="btn2" onclick="detalhes(`Moedas infinitas<br>Power Ups<br>Menu VIP`)">👁️ Ver detalhes</a>
+<small>📥 Downloads: <span id="d3">0</span></small>
+</div>
+
+</div>
+
+<footer>
+© 2026 Isac Mods TV - Todos direitos reservados
+</footer>
+
+<a href="https://chat.whatsapp.com/Bye9CWnyog5CggS0y6RxXA?mode=gi_c" target="_blank" class="float-btn" id="zap">💬</a>
+<a href="https://t.me/RATEXMODS" target="_blank" class="float-btn" id="tg">✈️</a>
+<a href="https://www.youtube.com/@isacmodstv" target="_blank" class="float-btn" id="yt">▶️</a>
+
+<div id="modal" class="modal">
+<div class="modal-content">
+<h3>📌 Funções</h3>
+<p id="texto"></p>
+<div class="close" onclick="fechar()">Fechar</div>
+</div>
+</div>
+
+<script>
+let d1=0,d2=0,d3=0;
+
+function contar(n){
+if(n==1){d1++;document.getElementById("d1").innerHTML=d1;}
+if(n==2){d2++;document.getElementById("d2").innerHTML=d2;}
+if(n==3){d3++;document.getElementById("d3").innerHTML=d3;}
+}
+
+function detalhes(txt){
+document.getElementById("texto").innerHTML=txt;
+document.getElementById("modal").style.display="block";
+}
+
+function fechar(){
+document.getElementById("modal").style.display="none";
+}
+
+function avaliar(el){
+let stars = el.querySelectorAll("span");
+stars.forEach((s,i)=>{
+s.onclick = () => {
+stars.forEach(st=>st.classList.remove("on"));
+for(let j=0;j<=i;j++) stars[j].classList.add("on");
+}
+});
+}
+</script>
+
+</body>
+</html>
